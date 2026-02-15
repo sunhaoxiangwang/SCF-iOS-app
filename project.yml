@@ -1,0 +1,44 @@
+name: SCFProxy
+options:
+  bundleIdPrefix: com.scf.proxy
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.0"
+
+packages:
+  SCFKit:
+    path: SCFKit
+
+targets:
+  SCFProxy:
+    type: application
+    platform: iOS
+    sources:
+      - SCFProxy
+    dependencies:
+      - target: PacketTunnel
+      - package: SCFKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.scf.proxy
+        INFOPLIST_FILE: SCFProxy/Info.plist
+        CODE_SIGN_ENTITLEMENTS: SCFProxy/SCFProxy.entitlements
+        SWIFT_VERSION: "5.9"
+    entitlements:
+      path: SCFProxy/SCFProxy.entitlements
+
+  PacketTunnel:
+    type: app-extension
+    platform: iOS
+    sources:
+      - PacketTunnel
+    dependencies:
+      - package: SCFKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.scf.proxy.PacketTunnel
+        INFOPLIST_FILE: PacketTunnel/Info.plist
+        CODE_SIGN_ENTITLEMENTS: PacketTunnel/PacketTunnel.entitlements
+        SWIFT_VERSION: "5.9"
+    entitlements:
+      path: PacketTunnel/PacketTunnel.entitlements

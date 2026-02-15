@@ -1,0 +1,493 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C97DD37896718000F0E2472 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6A7A09D552D058821C60A03 /* PacketTunnelProvider.swift */; };
+		43AEEE9873DDAEE2DA7B4844 /* PacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A845CA3B369CE0D6001FFFB0 /* PacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5294C0174FCB57FD824878FD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D91838ECF262FA72EA9572B4 /* ContentView.swift */; };
+		74895D6BC3B6806E98F34F3C /* VPNManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34232699A6D11AE8FB33D2E3 /* VPNManager.swift */; };
+		93AAE3349D674BCC4F7AB0DF /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52E65F6A5D784FF33B2C6DA0 /* Config.swift */; };
+		9ACA96378025D8E97B411F8D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17D39D915585F89ED0DEF945 /* Assets.xcassets */; };
+		B3CD698A5686CC4F1CB8451A /* SCFKit in Frameworks */ = {isa = PBXBuildFile; productRef = 09C6719C0F584E4A3B1300F2 /* SCFKit */; };
+		CF105315991AB1CAA99FFF57 /* SCFProxyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23CECBE00A95B59C8752D5B1 /* SCFProxyApp.swift */; };
+		F381FAD449160C567830C45F /* SCFKit in Frameworks */ = {isa = PBXBuildFile; productRef = C3FE00313E80B5198C5C4793 /* SCFKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		86770562952A516CA416624D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 537186622319A975CDA45B6F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 726119AA032FFF11F5105236;
+			remoteInfo = PacketTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B457E385E1F0431C19294E79 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				43AEEE9873DDAEE2DA7B4844 /* PacketTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		096D5268780ED031DBB30098 /* PacketTunnel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PacketTunnel.entitlements; sourceTree = "<group>"; };
+		179B6D4FB68DABEF67E94585 /* SCFProxy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SCFProxy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		17D39D915585F89ED0DEF945 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1AB5F49B819B092F71F8ECB5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		23CECBE00A95B59C8752D5B1 /* SCFProxyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SCFProxyApp.swift; sourceTree = "<group>"; };
+		34232699A6D11AE8FB33D2E3 /* VPNManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VPNManager.swift; sourceTree = "<group>"; };
+		52E65F6A5D784FF33B2C6DA0 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		63A4416E8969B649B96ACBE5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8E192606F8E09CF068DDA28A /* SCFProxy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SCFProxy.entitlements; sourceTree = "<group>"; };
+		A845CA3B369CE0D6001FFFB0 /* PacketTunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D00FA24B3C9C00FBFFFB7A1D /* SCFKit */ = {isa = PBXFileReference; lastKnownFileType = folder; path = SCFKit; sourceTree = SOURCE_ROOT; };
+		D6A7A09D552D058821C60A03 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		D91838ECF262FA72EA9572B4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		253705681D2AB4F81A72EBDC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F381FAD449160C567830C45F /* SCFKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D356BF83EB7FEBEF0358A1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3CD698A5686CC4F1CB8451A /* SCFKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		137129AF6C4D303805FBAEFC = {
+			isa = PBXGroup;
+			children = (
+				6405721767BE1F6CAF466D19 /* Packages */,
+				EBD1FB0A9315A494FB25ABEA /* PacketTunnel */,
+				FA9CB40453E25727C9428D8E /* SCFProxy */,
+				3A8890D278E95DCA84BC0DA5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A8890D278E95DCA84BC0DA5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A845CA3B369CE0D6001FFFB0 /* PacketTunnel.appex */,
+				179B6D4FB68DABEF67E94585 /* SCFProxy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6405721767BE1F6CAF466D19 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D00FA24B3C9C00FBFFFB7A1D /* SCFKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		EBD1FB0A9315A494FB25ABEA /* PacketTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				63A4416E8969B649B96ACBE5 /* Info.plist */,
+				096D5268780ED031DBB30098 /* PacketTunnel.entitlements */,
+				D6A7A09D552D058821C60A03 /* PacketTunnelProvider.swift */,
+			);
+			path = PacketTunnel;
+			sourceTree = "<group>";
+		};
+		FA9CB40453E25727C9428D8E /* SCFProxy */ = {
+			isa = PBXGroup;
+			children = (
+				17D39D915585F89ED0DEF945 /* Assets.xcassets */,
+				52E65F6A5D784FF33B2C6DA0 /* Config.swift */,
+				D91838ECF262FA72EA9572B4 /* ContentView.swift */,
+				1AB5F49B819B092F71F8ECB5 /* Info.plist */,
+				8E192606F8E09CF068DDA28A /* SCFProxy.entitlements */,
+				23CECBE00A95B59C8752D5B1 /* SCFProxyApp.swift */,
+				34232699A6D11AE8FB33D2E3 /* VPNManager.swift */,
+			);
+			path = SCFProxy;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5AD3B9E6C71DB58C5D3E52B1 /* SCFProxy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0238303651990F8481FC9AF /* Build configuration list for PBXNativeTarget "SCFProxy" */;
+			buildPhases = (
+				774DF5F0CD2DE0C8248118C0 /* Sources */,
+				A45F0C296836BE16ABAB7394 /* Resources */,
+				6D356BF83EB7FEBEF0358A1E /* Frameworks */,
+				B457E385E1F0431C19294E79 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A22432392B57B9E4EB5F0837 /* PBXTargetDependency */,
+			);
+			name = SCFProxy;
+			packageProductDependencies = (
+				09C6719C0F584E4A3B1300F2 /* SCFKit */,
+			);
+			productName = SCFProxy;
+			productReference = 179B6D4FB68DABEF67E94585 /* SCFProxy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		726119AA032FFF11F5105236 /* PacketTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D7CA83EE71E9DCF0CC326AD /* Build configuration list for PBXNativeTarget "PacketTunnel" */;
+			buildPhases = (
+				2FC1A9F9D39114A56FA296AF /* Sources */,
+				253705681D2AB4F81A72EBDC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PacketTunnel;
+			packageProductDependencies = (
+				C3FE00313E80B5198C5C4793 /* SCFKit */,
+			);
+			productName = PacketTunnel;
+			productReference = A845CA3B369CE0D6001FFFB0 /* PacketTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		537186622319A975CDA45B6F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 393E1EA521490AD4C9D12BC2 /* Build configuration list for PBXProject "SCFProxy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 137129AF6C4D303805FBAEFC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9AFD1B3C21BD19A0DAEB9D71 /* XCLocalSwiftPackageReference "SCFKit" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				726119AA032FFF11F5105236 /* PacketTunnel */,
+				5AD3B9E6C71DB58C5D3E52B1 /* SCFProxy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A45F0C296836BE16ABAB7394 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACA96378025D8E97B411F8D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2FC1A9F9D39114A56FA296AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C97DD37896718000F0E2472 /* PacketTunnelProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		774DF5F0CD2DE0C8248118C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93AAE3349D674BCC4F7AB0DF /* Config.swift in Sources */,
+				5294C0174FCB57FD824878FD /* ContentView.swift in Sources */,
+				CF105315991AB1CAA99FFF57 /* SCFProxyApp.swift in Sources */,
+				74895D6BC3B6806E98F34F3C /* VPNManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A22432392B57B9E4EB5F0837 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 726119AA032FFF11F5105236 /* PacketTunnel */;
+			targetProxy = 86770562952A516CA416624D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08570B4CDF05BC2CDA83B4C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1722CE29EDD844C500D6A7CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SCFProxy/SCFProxy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = UFMB75AHV5;
+				INFOPLIST_FILE = SCFProxy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scf.proxy;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4FDB4B4F52F1F9F13F1DE79F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				DEVELOPMENT_TEAM = UFMB75AHV5;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scf.proxy.PacketTunnel;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A40D25A64694974949A43FEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/PacketTunnel.entitlements;
+				DEVELOPMENT_TEAM = UFMB75AHV5;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scf.proxy.PacketTunnel;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B03D60EBC8E8B75FDACBFEF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D4EB4F3C0009E8A748CEF501 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SCFProxy/SCFProxy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = UFMB75AHV5;
+				INFOPLIST_FILE = SCFProxy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scf.proxy;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		393E1EA521490AD4C9D12BC2 /* Build configuration list for PBXProject "SCFProxy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B03D60EBC8E8B75FDACBFEF6 /* Debug */,
+				08570B4CDF05BC2CDA83B4C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9D7CA83EE71E9DCF0CC326AD /* Build configuration list for PBXNativeTarget "PacketTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A40D25A64694974949A43FEA /* Debug */,
+				4FDB4B4F52F1F9F13F1DE79F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A0238303651990F8481FC9AF /* Build configuration list for PBXNativeTarget "SCFProxy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1722CE29EDD844C500D6A7CC /* Debug */,
+				D4EB4F3C0009E8A748CEF501 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		9AFD1B3C21BD19A0DAEB9D71 /* XCLocalSwiftPackageReference "SCFKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = SCFKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		09C6719C0F584E4A3B1300F2 /* SCFKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SCFKit;
+		};
+		C3FE00313E80B5198C5C4793 /* SCFKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SCFKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 537186622319A975CDA45B6F /* Project object */;
+}
